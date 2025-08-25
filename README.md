@@ -1,8 +1,8 @@
 # Saikrishna-Portfolio 
-Software Engineer with 2+ years of experience writing code, debugging, and reviewing complex systems and distributed networks using Java, and JavaScript. Strong background in data structures, algorithms, compute technologies, and accessible development.
+Software Engineer with 3+ years of experience writing code, debugging, and reviewing complex systems and distributed networks using Java, and JavaScript. Strong background in data structures, algorithms, compute technologies, and accessible development.
 
 Click the link below to open my portfolio.
-<https://nagulapellysaikrishna.github.io/saikrishna/> 
+<https://nagulapellysaikrishna.github.io/> 
 
 ## Development server
 
