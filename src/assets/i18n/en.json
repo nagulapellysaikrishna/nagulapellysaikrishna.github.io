@@ -1,97 +1,100 @@
 {
-    "Header.Item1": "About me",
-    "Header.Item2": "Experience",
-    "Header.Item3": "Projects",
-    "Header.Item4": "Contact",
-    "Header.cvBtn": "Resume",
-    "Header.cvName": "Nagulapelly_Sai Krishna_Resume.pdf",
-    "Banner.Pretitle": "Hello! My name is",
-    "Banner.Description": "Software Engineer with over 3 years of experience writing code, debugging, and reviewing complex systems and distributed networks using Java, and JavaScript. Strong background in data structures, algorithms, compute technologies, and accessible development.",
-    "Banner.ActionBtn": "Get in touch",
-    "AboutMe.Title": "About me",
-    "AboutMe.Paragraphs": [
-        "Experienced Software Engineer with a strong background in developing full-stack web applications, optimizing code for performance improvements, and designing fault-tolerant software architectures. Skilled in Java, JavaScript, TypeScript, SQL, Python, Spring Boot, Spring MVC, Angular, Hibernate, MongoDB, MySQL, Cassandra, Git, Maven, Jira, Jenkins, and SonarQube."
-    ],
-    "Experience.Title": "Experience",
-    "Experience.Jobs": [
-        {
-            "Tab": "STG",
-            "Title": "Software Engineer",
-            "Date": "05/2022 - Present",
-            "Description": [
-                "Developed a full-stack web application that increased user interaction by 45% in 8 months.",
-                "Developed fault-tolerant software architecture resulting in 98% uptime in 3 months.",
-                "Optimized code to reduce page load time by 30% in 6 months, reducing server costs.",
-                "Designed, coded, and tested software architecture resulting in a 50% decrease in customer bug reports within 6 months."
-            ]
-        }
-    ],
-    "FeatureProjects.Title": "Projects that I was a part of",
-    "FeatureProjects.Label": "Featured Project",
-    "FeatureProjects.Projects": [
-        {
-            "Title": "NACS - CERT Application",
-            "Description": "Led development efforts for a groundbreaking project focused on testing vehicles and automating the generation of PDF reports detailing emissions and certification for each vehicle type. Utilized Java, Spring Boot, Angular, and MongoDB technologies.",
-            "Technologies": [
-                "Spring Boot",
-                "Mongo DB",
-                "MySql",
-                "Angular",
-                "CI/CD",
-                "RxJS"
-            ],
-            "imgs": [
-                "assets/images/ipm/image3.jpg"
-            ]
-        },
-        {
-            "Title": "Vehicle Buyback System",
-            "Description": "Streamlined the process for customers to sell their used vehicles to dealerships or buyers in cases such as Lemon law, customer dissatisfaction, legal settlements, or accident-damaged vehicles. Utilized Java, JavaScript, and other web development technologies.",
-            "Technologies": [
-                "Spring Boot",
-                "Mongo DB",
-                "MySql",
-                "Angular",
-                "CI/CD",
-                "RxJS"
-            ],
-            "imgs": [
-                "assets/images/ipm/image2.jpeg"
-            ]
-        },
-        {
-            "Title": "Insight Project Manager",
-            "Description": "Developed the Timesheet (Insight PM application) to track employee performance, generate reports, and manage timesheets. Utilized Java, JavaScript, Spring, Angular, and other relevant technologies.",
-             "Technologies": [
-                "Spring Boot",
-                "Mongo DB",
-                "MySql",
-                "Angular",
-                "CI/CD",
-                "RxJS"
-            ],
-            "imgs": [
-                "assets/images/ipm/image1.png"
-            ]
-        }
-    ],
-    "OtherProjects.Title": "More personal projects",
-    "OtherProjects.Projects": [
-        {
-            "Title": "JWT Integration",
-            "Description": "JWT AUTHENTICATION IN SPRING BOOT WITH MySQL DB",
-            "ghLink": "https://github.com/nagulapellysaikrishna/springboot-jwt",
-            "demoLink": "https://github.com/nagulapellysaikrishna/springboot-jwt",
-            "Technologies": [
-                "Spring boot",
-                "JWT",
-                "Java",
-                "MySQL"
-            ]
-        }
-    ],
-    "Contact.Pretitle": "What’s Next",
-    "Contact.Title": "Get in touch!",
-    "Contact.Content": "I will be happy to receive your contact if you want to talk about new opportunities. Write me, and I will reply as soon as I see your message. Simple one-page design that features a profile letter with basic information about a person.",
-    "Contact.Btn": "Say Hello"
+  "Header.Item1": "About me",
+  "Header.Item2": "Experience",
+  "Header.Item3": "Projects",
+  "Header.Item4": "Contact",
+  "Header.cvBtn": "Resume",
+  "Header.cvName": "Nagulapelly_Sai_Krishna_Resume.pdf",
+
+  "Banner.Pretitle": "Hello! My name is",
+  "Banner.Description": "Software Engineer with 3+ years of experience in building enterprise-grade distributed systems, modernizing legacy applications into cloud-native microservices, and developing scalable full-stack solutions. Strong expertise in Java, Spring Boot, Angular, and Apache Kafka, with proven ability to deliver cost-efficient and high-performance software.",
+  "Banner.ActionBtn": "Get in touch",
+
+  "AboutMe.Title": "About me",
+  "AboutMe.Paragraphs": [
+    "Experienced Software Engineer with a strong background in developing full-stack web applications, event-driven microservices, and distributed architectures. Skilled in Java, JavaScript, TypeScript, SQL, Spring Boot, Angular, Hibernate, Docker, Kubernetes, Apache Kafka, MongoDB, MySQL, Git, Jenkins, and SonarQube. Adept at leveraging Generative AI (ChatGPT, Copilot, Amazon Q) to accelerate development and improve productivity."
+  ],
+
+  "Experience.Title": "Experience",
+  "Experience.Jobs": [
+    {
+      "Tab": "DTCC",
+      "Title": "Software Engineer",
+      "Date": "01/2025 – Present",
+      "Description": [
+        "Contributing end-to-end to DTCC’s enterprise-wide Institutional Trade Processing (ITP) Trade Suite modernization program, replacing legacy mainframe systems with cloud-native Spring Boot microservices.",
+        "Designed and implemented distributed, event-driven architecture using Apache Kafka for millions of daily trade events, reducing latency by 50%.",
+        "Leveraged Docker and CI/CD pipelines, reducing release lead times from weeks to days, while improving scalability for peak settlement volumes.",
+        "Adopted Generative AI tools (Copilot, ChatGPT, Amazon Q), accelerating delivery velocity by 30% and reducing production defects by 15%."
+      ]
+    },
+    {
+      "Tab": "STG",
+      "Title": "Software Engineer",
+      "Date": "05/2022 – 01/2025",
+      "Description": [
+        "Developed functionality for automating Vehicle Emissions Control Information (VECI) Label reports, resulting in $1.83M annual cost savings.",
+        "Played a pivotal role in building North American Compliance Suite (NACS) and HD-Verify, revolutionizing the vehicle homologation process for Ford Motor Company.",
+        "Streamlined and simplified legacy codebase, improving maintainability and scalability by 30%.",
+        "Implemented unit and integration testing strategies, achieving 95% code coverage and improving system reliability.",
+        "Engaged with stakeholders to deliver customer-centric solutions aligned with compliance requirements."
+      ]
+    }
+  ],
+
+  "FeatureProjects.Title": "Projects that I was a part of",
+  "FeatureProjects.Label": "Featured Project",
+  "FeatureProjects.Projects": [
+    {
+      "Title": "AI Chat-Based Assistant",
+      "Description": "Built a real-time AI chat platform with file uploads, streaming responses, avatars, and intelligent chat suggestions. Integrated voice mode using Deepgram for speech-to-text and designed scalable backend using Spring WebFlux.",
+      "Technologies": [
+        "Angular",
+        "Spring Boot",
+        "Spring WebFlux",
+        "Deepgram API",
+        "OpenAI API",
+        "Docker"
+      ],
+      "ghLink": "https://github.com/nagulapellysaikrishna/Chat-AI",
+      "imgs": [
+        "assets/images/chat-ai.png"
+      ]
+    },
+    {
+      "Title": "School Management Platform",
+      "Description": "Developed an end-to-end system covering student reports, fee collection, staff salaries, and analytics. Implemented dashboards with graphs, reducing manual administrative work by 50% and scaling to support institutions from nursery to 10th grade.",
+      "Technologies": [
+        "Angular",
+        "Spring Boot",
+        "MySQL",
+        "Chart.js",
+        "Docker"
+      ],
+      "imgs": [
+        "assets/images/school.png"
+      ]
+    }
+  ],
+
+  "OtherProjects.Title": "More personal projects",
+  "OtherProjects.Projects": [
+    {
+      "Title": "JWT Integration",
+      "Description": "Implemented JWT authentication in Spring Boot with MySQL, securing REST APIs with token-based authentication.",
+      "ghLink": "https://github.com/nagulapellysaikrishna/springboot-jwt",
+      "demoLink": "https://github.com/nagulapellysaikrishna/springboot-jwt",
+      "Technologies": [
+        "Spring Boot",
+        "JWT",
+        "Java",
+        "MySQL"
+      ]
+    }
+  ],
+
+  "Contact.Pretitle": "What’s Next",
+  "Contact.Title": "Get in touch!",
+  "Contact.Content": "I’ll be happy to connect if you want to discuss new opportunities or collaborations. Feel free to write to me, and I’ll reply as soon as possible.",
+  "Contact.Btn": "Say Hello"
 }
