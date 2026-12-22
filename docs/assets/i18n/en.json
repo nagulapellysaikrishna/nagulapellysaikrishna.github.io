@@ -7,12 +7,12 @@
   "Header.cvName": "Nagulapelly_Sai_Krishna_Resume.pdf",
 
   "Banner.Pretitle": "Hello! My name is",
-  "Banner.Description": "Java Full Stack Software Engineer with 5 years of experience building cloud-native, event-driven enterprise applications across aviation, fintech, and automotive compliance. Strong expertise in Java, Spring Boot, Microservices, Angular, TypeScript, Apache Kafka, AWS, GCP, Kubernetes, CI/CD automation, full-stack observability, and AI-assisted engineering workflows.",
+  "Banner.Description": "Java Full Stack Software Engineer with 5 years of experience building cloud-native, event-driven enterprise applications across aviation, fintech, and automotive compliance. Strong expertise in Java, Spring Boot, Microservices, Angular, TypeScript, Apache Kafka, Cloud, Kubernetes, CI/CD automation, full-stack observability, and AI-assisted engineering workflows.",
   "Banner.ActionBtn": "Get in touch",
 
   "AboutMe.Title": "About me",
   "AboutMe.Paragraphs": [
-    "Java Full Stack Software Engineer with 5 years of experience developing resilient full-stack web applications, event-driven microservices, and distributed architectures. Skilled in Java, Spring Boot, Spring WebFlux, Microservices, Angular, TypeScript, JavaScript, Apache Kafka, Hibernate, SQL, MySQL, MongoDB, AWS, GCP, Kubernetes, Docker, GitHub Actions, Jenkins, SonarQube, Dynatrace, Grafana, ADX (Azure Data Explorer), Cypress, Playwright, JUnit, Mockito, Jasmine, and Karma. Experienced in AI-assisted engineering using GitHub Copilot, AWS Kiro (spec-driven development), Google Antigravity (agentic workflows), and Amazon Q to accelerate delivery while maintaining strict code quality and review standards."
+    "Java Full Stack Software Engineer with 5 years of experience developing resilient full-stack web applications, event-driven microservices, and distributed architectures. Skilled in Java, Spring Boot, Spring WebFlux, Microservices, Angular, TypeScript, JavaScript, Apache Kafka, Hibernate, SQL, MySQL, MongoDB, Cloud Platforms, Kubernetes, Docker, GitHub Actions, Jenkins, SonarQube, Dynatrace, Grafana, ADX (Azure Data Explorer), Cypress, Playwright, JUnit, Mockito, Jasmine, and Karma. Experienced in AI-assisted engineering using GitHub Copilot, Kiro (spec-driven development), Google Antigravity (agentic workflows), and Amazon Q to accelerate delivery while maintaining strict code quality and review standards."
   ],
 
   "Experience.Title": "Experience",
@@ -26,7 +26,7 @@
         "Drove full-stack observability, alerting, and incident triage/RCA across Kubernetes (K8s) workloads with Dynatrace, Grafana, and ADX (Azure Data Explorer), lowering MTTR and boosting reliability.",
         "Automated multi-environment build, release, and branching workflows via GitHub Actions CI/CD, eliminating manual deployment overhead.",
         "Built automated end-to-end (E2E) testing suites with Cypress and Playwright, cutting regression cycles across core booking flows.",
-        "Accelerated feature delivery and test scaffolding with GitHub Copilot, AWS Kiro (spec-driven workflows), and Google Antigravity (agentic refactoring), while enforcing branching strategies and rigorous code reviews."
+        "Accelerated feature delivery and test scaffolding with GitHub Copilot, Kiro (spec-driven workflows), and Google Antigravity (agentic refactoring), while enforcing branching strategies and rigorous code reviews."
       ]
     },
     {
