@@ -7,25 +7,37 @@
   "Header.cvName": "Nagulapelly_Sai_Krishna_Resume.pdf",
 
   "Banner.Pretitle": "Hello! My name is",
-  "Banner.Description": "Software Engineer with 3+ years of experience in building enterprise-grade distributed systems, modernizing legacy applications into cloud-native microservices, and developing scalable full-stack solutions. Strong expertise in Java, Spring Boot, Angular, and Apache Kafka, with proven ability to deliver cost-efficient and high-performance software.",
+  "Banner.Description": "Java Full Stack Software Engineer with 5 years of experience building cloud-native, event-driven enterprise applications across aviation, fintech, and automotive compliance. Strong expertise in Java, Spring Boot, Microservices, Angular, TypeScript, Apache Kafka, AWS, GCP, Kubernetes, CI/CD automation, full-stack observability, and AI-assisted engineering workflows.",
   "Banner.ActionBtn": "Get in touch",
 
   "AboutMe.Title": "About me",
   "AboutMe.Paragraphs": [
-    "Experienced Software Engineer with a strong background in developing full-stack web applications, event-driven microservices, and distributed architectures. Skilled in Java, JavaScript, TypeScript, SQL, Spring Boot, Angular, Hibernate, Docker, Kubernetes, Apache Kafka, MongoDB, MySQL, Git, Jenkins, and SonarQube. Adept at leveraging Generative AI (ChatGPT, Copilot, Amazon Q) to accelerate development and improve productivity."
+    "Java Full Stack Software Engineer with 5 years of experience developing resilient full-stack web applications, event-driven microservices, and distributed architectures. Skilled in Java, Spring Boot, Spring WebFlux, Microservices, Angular, TypeScript, JavaScript, Apache Kafka, Hibernate, SQL, MySQL, MongoDB, AWS, GCP, Kubernetes, Docker, GitHub Actions, Jenkins, SonarQube, Dynatrace, Grafana, ADX (Azure Data Explorer), Cypress, Playwright, JUnit, Mockito, Jasmine, and Karma. Experienced in AI-assisted engineering using GitHub Copilot, AWS Kiro (spec-driven development), Google Antigravity (agentic workflows), and Amazon Q to accelerate delivery while maintaining strict code quality and review standards."
   ],
 
   "Experience.Title": "Experience",
   "Experience.Jobs": [
     {
-      "Tab": "DTCC",
-      "Title": "Software Engineer",
-      "Date": "01/2025 – Present",
+      "Tab": "American Airlines",
+      "Title": "Software Engineer – Full Stack",
+      "Date": "06/2026 – Present",
       "Description": [
-        "Contributing end-to-end to DTCC’s enterprise-wide Institutional Trade Processing (ITP) Trade Suite modernization program, replacing legacy mainframe systems with cloud-native Spring Boot microservices.",
-        "Designed and implemented distributed, event-driven architecture using Apache Kafka for millions of daily trade events, reducing latency by 50%.",
-        "Leveraged Docker and CI/CD pipelines, reducing release lead times from weeks to days, while improving scalability for peak settlement volumes.",
-        "Adopted Generative AI tools (Copilot, ChatGPT, Amazon Q), accelerating delivery velocity by 30% and reducing production defects by 15%."
+        "Engineered high-throughput full-stack features and RESTful APIs for passenger reservation systems (Manage Reservation, Cancel Product) using Java, Spring Boot, Angular, and TypeScript.",
+        "Drove full-stack observability, alerting, and incident triage/RCA across Kubernetes (K8s) workloads with Dynatrace, Grafana, and ADX (Azure Data Explorer), lowering MTTR and boosting reliability.",
+        "Automated multi-environment build, release, and branching workflows via GitHub Actions CI/CD, eliminating manual deployment overhead.",
+        "Built automated end-to-end (E2E) testing suites with Cypress and Playwright, cutting regression cycles across core booking flows.",
+        "Accelerated feature delivery and test scaffolding with GitHub Copilot, AWS Kiro (spec-driven workflows), and Google Antigravity (agentic refactoring), while enforcing branching strategies and rigorous code reviews."
+      ]
+    },
+    {
+      "Tab": "DTCC",
+      "Title": "Software Engineer – Full Stack",
+      "Date": "01/2025 – 06/2026",
+      "Description": [
+        "Built cloud-native Java and Spring Boot microservices replacing legacy mainframe systems for DTCC’s Institutional Trade Processing (ITP) modernization.",
+        "Designed event-driven distributed systems with Apache Kafka, processing millions of daily trade events and cutting end-to-end latency by 50%.",
+        "Containerized microservices with Docker and established CI/CD pipelines, shortening release cycles from weeks to days.",
+        "Leveraged Generative AI tools (GitHub Copilot, Amazon Q, ChatGPT) to boost development velocity by 30% and cut production defects by 15%."
       ]
     },
     {
@@ -33,11 +45,11 @@
       "Title": "Software Engineer",
       "Date": "05/2022 – 01/2025",
       "Description": [
-        "Developed functionality for automating Vehicle Emissions Control Information (VECI) Label reports, resulting in $1.83M annual cost savings.",
-        "Played a pivotal role in building North American Compliance Suite (NACS) and HD-Verify, revolutionizing the vehicle homologation process for Ford Motor Company.",
-        "Streamlined and simplified legacy codebase, improving maintainability and scalability by 30%.",
-        "Implemented unit and integration testing strategies, achieving 95% code coverage and improving system reliability.",
-        "Engaged with stakeholders to deliver customer-centric solutions aligned with compliance requirements."
+        "Automated Vehicle Emissions Control Information (VECI) label reporting using Java, Spring Boot, Angular, and MySQL (SQL), delivering $1.83M in annual cost savings.",
+        "Developed enterprise compliance platforms (NACS, HD-Verify) with RESTful APIs used by Ford Motor Company for North American vehicle homologation.",
+        "Refactored legacy architecture into modular components, improving code maintainability and system scalability by 30%.",
+        "Authored unit and integration test suites using JUnit, Mockito, Jasmine, and Karma, achieving 95% code coverage and higher production reliability.",
+        "Collaborated with product owners and stakeholders in agile cycles to deliver compliance-critical, customer-centric solutions."
       ]
     }
   ],
@@ -47,7 +59,7 @@
   "FeatureProjects.Projects": [
     {
       "Title": "AI Chat-Based Assistant",
-      "Description": "Built a real-time AI chat platform with file uploads, streaming responses, avatars, and intelligent chat suggestions. Integrated voice mode using Deepgram for speech-to-text and designed scalable backend using Spring WebFlux.",
+      "Description": "Built a real-time AI chat platform with file uploads, streaming responses, avatars, and intelligent chat suggestions. Integrated voice mode using Deepgram for speech-to-text and architected a non-blocking reactive backend with Spring WebFlux, boosting throughput by 40%.",
       "Technologies": [
         "Angular",
         "Spring Boot",

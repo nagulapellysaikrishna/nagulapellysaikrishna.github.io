@@ -1,5 +1,5 @@
 # Saikrishna-Portfolio 
-Software Engineer with 3+ years of experience writing code, debugging, and reviewing complex systems and distributed networks using Java, and JavaScript. Strong background in data structures, algorithms, compute technologies, and accessible development.
+Java Full Stack Software Engineer with 5 years of experience building cloud-native, event-driven enterprise applications using Java, Spring Boot, Microservices, Angular, TypeScript, Apache Kafka, AWS, GCP, and Kubernetes. Experienced with CI/CD automation (GitHub Actions, Jenkins), full-stack observability (Dynatrace, Grafana, ADX), E2E testing (Cypress, Playwright), and AI-assisted engineering (GitHub Copilot, AWS Kiro, Google Antigravity, Amazon Q).
 
 Click the link below to open my portfolio.
 <https://nagulapellysaikrishna.github.io/> 
